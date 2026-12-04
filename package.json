@@ -1,0 +1,14 @@
+{
+  "name": "reoil-app",
+  "version": "1.0.0",
+  "description": "ReOil — Sistem Pengelolaan Pengumpulan & Penyaluran Minyak Jelantah Rumah Tangga (PRD v3.0 Final)",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test tests/reoil.test.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
